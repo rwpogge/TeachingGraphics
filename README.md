@@ -73,6 +73,11 @@ Graphics related to time-keeping and calendars.  First entry is solar vs. clock 
 a location on the earth (illustrates the equation of time and relation of local sunrise/sunset times to equinoxes,
 solstices, and ap/perihelion).
 
+### Population
+
+Graph of estimated global human population vs. time from the Neolithic (10000 BCE) to the
+present.  Data collected from the literature by the Gapminder Foundation.
+
 ## Dependencies
 
 Written and tested with Python 3.12 (Anaconda distro), using the following packages.
