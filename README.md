@@ -40,6 +40,10 @@ Proper motion and parallax animations using `astroquery` to retrieve astrometric
 based on Eric Tollerud's demo notebooks of Gaia DR3 queries, modified to show particular features relevant for 2nd-year astrophysics but also nice
 to show gen-ed ("Astro101") courses.
 
+Updated in Dec 2026 to use the Gaia DR4 data release.  Changes are mostly superficial, but I introduce a trick
+to extend the calendar before 4799BCE where the `astropy.Time` class can no longer use its time calculations
+natively. A little brute force, but it works OK for our purposes.
+
 Also has a notebook that uses Gaia and Hipparcos data to plot motions of the stars in the direction of the Big Dipper asterism, and create still frames
 ready to be combined into an animation of that motion using tools like `ffmpeg`.
 
